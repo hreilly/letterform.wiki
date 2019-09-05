@@ -10,4 +10,4 @@ Please note, this project is still in progress. You're more than welcome to use 
 
 ### Images 
 
-Always size your images to the largest you want them to possibly display. This is because certain email clients will always render `width:100%` images at their native resolution, regardless of container size.
+Always size your images to the largest you want them to possibly display. This is because certain email clients will always render `width:100%` images at their native resolution, regardless of container size. The main takeaway here is that full-width images should never be natively larger than your center column.
