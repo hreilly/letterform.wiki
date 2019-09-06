@@ -15,3 +15,7 @@ Always size your images to the largest you want them to possibly display. This i
 ### Padding & Margins
 
 There is good support for both pixel and percentage based negative spaces, but watch out for which block level is being used in the calculation. For best results, apply padding and margin to `<tr>` or `<td>` elements, as some clients will forcibly style `<p>` and `<h#>` tags, even when you use preventative measures. However, you can also play with line-height for more flexibility in your layout designs. One of my favorite fool-proof spacer tricks is `<p style="line-height: 20px>&nbsp;</p>`, where you can set to the line height to your liking. This works especially well with consecutive or nested tables.
+
+### Typography
+
+A good font stack is the most essential part of your email typography. Even if it's as simple as `font-family: 'Arial', sans-serif`, you're maintaining a consistent look and managing what your readers receive. You'll find instructions in the repo for utilizing web fonts for more creativity. For help building a nice fallback stack of common "web safe" system fonts, check out [cssfontstack.com](https://www.cssfontstack.com/).
