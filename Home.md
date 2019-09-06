@@ -18,4 +18,4 @@ There is good support for both pixel and percentage based negative spaces, but w
 
 ### Typography
 
-A good font stack is the most essential part of your email typography. Even if it's as simple as `font-family: 'Arial', sans-serif`, you're maintaining a consistent look and managing what your readers receive. You'll find instructions in the repo for utilizing web fonts for more creativity. For help building a nice fallback stack of common "web safe" system fonts, check out [cssfontstack.com](https://www.cssfontstack.com/).
+A good font stack is the most essential part of your email typography. Even if it's as simple as `font-family: Arial, 'sans-serif'`, you're maintaining a consistent look and managing what your readers receive. You'll find instructions in the repo for utilizing web fonts for more creativity. For help building a nice fallback stack of common "web safe" system fonts, check out [cssfontstack.com](https://www.cssfontstack.com/).
