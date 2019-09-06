@@ -6,6 +6,6 @@ Solid inliner and free test emails: [Litmus Putsmail](https://putsmail.com/)
 
 Every unicode character you can imagine: [&what:](http://www.amp-what.com/)
 
-Build custom tracking links for Google Analytics: [Campaign URL Builder](https://ga-dev-tools.appspot.com/campaign-url-builder/)
+Build custom tracking links for analytics: [Campaign URL Builder](https://ga-dev-tools.appspot.com/campaign-url-builder/)
 
 Real emails (sometimes code!) and inspiration, plus a great newsletter: [Really Good Emails](https://reallygoodemails.com/)
