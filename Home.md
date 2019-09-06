@@ -16,7 +16,7 @@ Your work will be much less time-consuming if you write CSS and use a service to
 
 ### Padding & Margins
 
-There is good support for both pixel and percentage based negative spaces, but watch out for which block level is being used in the calculation. For best results, apply padding and margin to `<tr>` or `<td>` elements, as some clients will forcibly style `<p>` and `<h#>` tags, even when you use preventative measures. However, you can also play with line-height for more flexibility in your layout designs. One of my favorite fool-proof spacer tricks is `<p style="line-height: 20px>&nbsp;</p>`, where you can set to the line height to your liking. This works especially well with consecutive or nested tables.
+There is good support for both pixel and percentage based negative spaces, but watch out for which block level is being used in the calculation. For best results, apply padding and margin to `<tr>` or `<td>` elements, as some clients will forcibly style `<p>` and `<h#>` tags, even when you use preventative measures. However, you can also play with line-height for more flexibility in your layout designs. One of my favorite fool-proof spacer tricks is `<p style="line-height: 20px;">&nbsp;</p>`, where you can set to the line height to your liking. This works especially well with consecutive or nested tables.
 
 ### Typography
 
