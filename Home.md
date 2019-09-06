@@ -12,7 +12,7 @@ Always size your images to the largest you want them to possibly display. This i
 
 ### Inlining
 
-Your work will be much less time-consuming if you write CSS and use a service to pull all of your clean styles inline. This is especially important for client fixes, as they often need to be applied to every single element. Do you really want to add `mso-table-lspace: 0pt !important` to every single tag? 
+Your work will be much less time-consuming if you write CSS and use a service to pull all of your clean styles inline. This is especially important for client fixes, as they often need to be applied to everywhere. Do you really want to add `mso-table-lspace: 0pt !important` to every single tag? 
 
 ### Padding & Margins
 
