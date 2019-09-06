@@ -8,4 +8,4 @@ Every unicode character you can imagine: [&what:](http://www.amp-what.com/)
 
 Build custom tracking links for Google Analytics: [Campaign URL Builder](https://ga-dev-tools.appspot.com/campaign-url-builder/)
 
-Real, industry-leading emails (sometimes including code!) and inspiration, plus a great newsletter: [Really Good Emails](https://reallygoodemails.com/)
+Real emails (sometimes code!) and inspiration, plus a great newsletter: [Really Good Emails](https://reallygoodemails.com/)
