@@ -6,6 +6,10 @@ Please note, this project is still in progress. You're more than welcome to use 
 
 ## Quick Reference
 
+### Comments
+
+There's some debate on whether comments can trigger spam filters or negatively impact your email, but the general consensus seems to support that they're safe to use. Either way, if you can't properly navigate through the elements of your email, you're far more likely to make mistakes that really will impact your recipients. It's usually helpful to mark where a large block begins and ends; some sections benefit from an explanation of purpose, especially CSS fixes.
+
 ### Images 
 
 Always size your images to the largest you want them to possibly display. This is because certain email clients will always render `width:100%` images at their native resolution, regardless of container size. The main takeaway here is that full-width images should never be natively larger than your center column; otherwise, they will blow out the layout.
