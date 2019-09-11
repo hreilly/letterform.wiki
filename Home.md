@@ -6,6 +6,10 @@ Please note, this project is still in progress. You're more than welcome to use 
 
 ## Quick Reference
 
+### !important: Working with the Cascade
+
+Because email generally isn't truly responsive, you'll only get one !important designator that can override your initial style - so choose wisely. Most often, you'll use this to hide and show block level elements. A common example would be to switch between an image block for desktop versus mobile. Keep in mind, this switch can be unreliable and often requires additional sorcery. You'll also need to use `!important` to override default styling from email clients.
+
 ### Comments
 
 There's some debate on whether comments can trigger spam filters or negatively impact your email, but the general consensus seems to support that they're safe to use. Either way, if you can't properly navigate through the elements of your email, you're far more likely to make mistakes that really will impact your recipients. It's usually helpful to mark where a large block begins and ends; some sections benefit from an explanation of purpose, especially CSS fixes.
