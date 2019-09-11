@@ -10,6 +10,10 @@ Please note, this project is still in progress. You're more than welcome to use 
 
 Because email generally isn't truly responsive, you'll only get one !important designator that can override your initial style - so choose wisely. Most often, you'll use this to hide and show block level elements. A common example would be to switch between an image block for desktop versus mobile. Keep in mind, this switch can be unreliable and often requires additional sorcery. You'll also need to use `!important` to override default styling from email clients.
 
+### Box Model
+
+If you're familiar with web design, you likely understand the levels of the box model. On a web page, you can typically apply each level to the same element (i.e., a button with padding, border, and margin). In email, the box model often has to be abstracted a little further. You will sometimes need to apply padding and margin to different levels of a table, table rows, or table cells. The web box model is like a gobstopper, with all the layers integrated in a single object; the email box model is often more like Russian nesting dolls, where each layer is manipulated discretely.
+
 ### Comments
 
 There's some debate on whether comments can trigger spam filters or negatively impact your email, but the general consensus seems to support that they're safe to use. Either way, if you can't properly navigate through the elements of your email, you're far more likely to make mistakes that really will impact your recipients. It's usually helpful to mark where a large block begins and ends; some sections benefit from an explanation of purpose, especially CSS fixes.
