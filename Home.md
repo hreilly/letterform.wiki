@@ -1,8 +1,8 @@
 Welcome to the letterform wiki!
 
-This project is a designed to eventually offer a comprehensive overview of the "why" behind progressive email design. It includes boilerplate pieces, CSS classes, FAQs, guidelines, modules, and tutorials. 
+This project is designed to eventually offer a comprehensive overview of the "why" behind progressive email design. It includes boilerplate pieces, CSS classes, FAQs, guidelines, modules, and tutorials. 
 
-Please note, this project is still in progress. You're more than welcome to use it as you wish, and the boilerplate is in a stable form. From this point forward, I'll continue to add progressive enhancements and template pieces as I can.
+Please note, this project is still in progress, and likely will be for some time. You're more than welcome to use it as you wish, and the boilerplate is in a stable form. From this point forward, I'll continue to add progressive enhancements and template pieces as I can.
 
 ## Quick Reference
 
